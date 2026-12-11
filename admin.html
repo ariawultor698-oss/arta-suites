@@ -1,0 +1,544 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARTA ADMIN</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  background: #faf9f6;
+  color: #292929;
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid #eee;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #a78345;
+  font-family: Georgia, serif;
+  letter-spacing: 3px;
+  font-size: 23px;
+  direction: ltr;
+}
+
+.header-label {
+  color: #888;
+  font-size: 12px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.welcome {
+  margin-bottom: 28px;
+}
+
+.welcome h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.welcome p {
+  color: #888;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.sidebar, .panel {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 7px;
+}
+
+.sidebar {
+  padding: 18px;
+}
+
+.sidebar h3 {
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.menu-item {
+  padding: 11px;
+  font-size: 12px;
+  color: #666;
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+.menu-item.active {
+  background: #f7f2e9;
+  color: #9b783e;
+  font-weight: 600;
+}
+
+.panel {
+  padding: 25px;
+}
+
+.panel h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.panel-desc {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 25px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+.field {
+  margin-bottom: 17px;
+}
+
+.field.full {
+  grid-column: 1 / -1;
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 7px;
+  color: #555;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #b5945b;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.upload-box {
+  border: 1px dashed #c9b38d;
+  background: #fcfaf6;
+  padding: 22px;
+  text-align: center;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #9b783e;
+  font-size: 12px;
+}
+
+.upload-box input {
+  display: none;
+}
+
+#image-preview {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+  margin-top: 12px;
+}
+
+#image-preview img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+button {
+  padding: 11px 20px;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  border: 1px solid #a78345;
+  background: white;
+  color: #9b783e;
+  border-radius: 3px;
+}
+
+button.primary {
+  background: #a78345;
+  color: white;
+}
+
+button:hover {
+  opacity: .85;
+}
+
+.notice {
+  background: #faf6ed;
+  border-right: 3px solid #b5945b;
+  padding: 13px;
+  margin-top: 25px;
+  font-size: 11px;
+  color: #776342;
+  line-height: 2;
+}
+
+.preview {
+  display: none;
+  margin-top: 25px;
+  border-top: 1px solid #eee;
+  padding-top: 22px;
+}
+
+.preview h3 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.preview-card {
+  max-width: 320px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.preview-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.preview-info {
+  padding: 14px;
+}
+
+.preview-info h4 {
+  font-size: 15px;
+}
+
+.preview-info p {
+  color: #888;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.preview-price {
+  color: #a78345 !important;
+  font-weight: 700;
+  font-size: 13px !important;
+  margin-top: 12px !important;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+  font-size: 10px;
+  direction: ltr;
+  letter-spacing: 2px;
+}
+
+@media(max-width:750px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .panel {
+    padding: 17px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .field.full {
+    grid-column: auto;
+  }
+
+  .logo {
+    font-size: 19px;
+  }
+
+  #image-preview {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ARTA SUITES</div>
+  <div class="header-label">پنل مدیریت اقامتگاه‌ها</div>
+</header>
+
+<main class="container">
+
+  <div class="welcome">
+    <h1>خوش آمدی، مدیر آرتا</h1>
+    <p>مدیریت و ثبت اقامتگاه‌های ARTA SUITES</p>
+  </div>
+
+  <div class="dashboard">
+
+    <aside class="sidebar">
+      <h3>مدیریت سایت</h3>
+      <div class="menu-item active">＋ افزودن اقامتگاه</div>
+      <div class="menu-item">▣ مدیریت آگهی‌ها</div>
+      <div class="menu-item">⚙ تنظیمات</div>
+    </aside>
+
+    <section class="panel">
+
+      <h2>افزودن اقامتگاه جدید</h2>
+      <p class="panel-desc">
+        اطلاعات اقامتگاه را وارد و تصاویر آن را انتخاب کن.
+      </p>
+
+      <form id="listing-form">
+
+        <div class="form-grid">
+
+          <div class="field">
+            <label>عنوان اقامتگاه</label>
+            <input id="title" type="text"
+              placeholder="مثلاً سوئیت لوکس دوخوابه">
+          </div>
+
+          <div class="field">
+            <label>نوع اقامتگاه</label>
+            <select id="type">
+              <option value="سوئیت">سوئیت</option>
+              <option value="هتل">هتل</option>
+              <option value="ویلا">ویلا</option>
+              <option value="آپارتمان">آپارتمان</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label>آدرس اقامتگاه</label>
+            <input id="address" type="text"
+              placeholder="شهر، خیابان، محله">
+          </div>
+
+          <div class="field">
+            <label>متراژ (متر مربع)</label>
+            <input id="area" type="number" placeholder="مثلاً ۸۰">
+          </div>
+
+          <div class="field">
+            <label>ظرفیت اقامتگاه (نفر)</label>
+            <input id="capacity" type="number" placeholder="مثلاً ۴">
+          </div>
+
+          <div class="field">
+            <label>قیمت روزهای عادی (تومان)</label>
+            <input id="normal-price" type="number" placeholder="مثلاً ۱۵۰۰۰۰۰">
+          </div>
+
+          <div class="field">
+            <label>قیمت آخر هفته (تومان)</label>
+            <input id="weekend-price" type="number" placeholder="مثلاً ۲۰۰۰۰۰۰">
+          </div>
+
+          <div class="field">
+            <label>قیمت تعطیلات (تومان)</label>
+            <input id="holiday-price" type="number" placeholder="مثلاً ۲۵۰۰۰۰۰">
+          </div>
+
+          <div class="field">
+            <label>هزینه هر نفر اضافه (تومان)</label>
+            <input id="extra-price" type="number" placeholder="اختیاری">
+          </div>
+
+          <div class="field full">
+            <label>امکانات اقامتگاه</label>
+            <input id="features" type="text"
+              placeholder="پارکینگ، اینترنت، اتاق مستر و...">
+          </div>
+
+          <div class="field full">
+            <label>توضیحات اقامتگاه</label>
+            <textarea id="description"
+              placeholder="توضیحات کامل اقامتگاه..."></textarea>
+          </div>
+
+          <div class="field">
+            <label>شماره تماس</label>
+            <input id="phone" type="tel"
+              placeholder="مثلاً 09123456789">
+          </div>
+
+          <div class="field">
+            <label>شماره واتساپ</label>
+            <input id="whatsapp" type="tel"
+              placeholder="مثلاً 989123456789">
+          </div>
+
+          <div class="field full">
+            <label>تصاویر اقامتگاه</label>
+
+            <label class="upload-box">
+              ＋ انتخاب تصاویر از دستگاه
+              <input id="photos" type="file"
+                accept="image/*" multiple>
+            </label>
+
+            <div id="image-preview"></div>
+          </div>
+
+        </div>
+
+        <div class="actions">
+          <button class="primary" type="submit">
+            پیش‌نمایش آگهی
+          </button>
+
+          <button type="reset" id="reset-button">
+            پاک کردن فرم
+          </button>
+        </div>
+
+      </form>
+
+      <div class="preview" id="preview">
+        <h3>پیش‌نمایش آگهی</h3>
+
+        <div class="preview-card">
+          <img id="preview-image" alt="تصویر اقامتگاه">
+
+          <div class="preview-info">
+            <h4 id="preview-title"></h4>
+            <p id="preview-address"></p>
+            <p class="preview-price" id="preview-price"></p>
+            <p id="preview-specs"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice">
+        این نسخه فعلاً برای طراحی و پیش‌نمایش فرم است.
+        آگهی‌ها هنوز ذخیره یا در سایت اصلی منتشر نمی‌شوند.
+        اتصال امن و ذخیره‌سازی دائمی در مرحله بعد انجام خواهد شد.
+      </div>
+
+    </section>
+
+  </div>
+
+</main>
+
+<footer>
+  ARTA SUITES — ADMIN PANEL
+</footer>
+
+<script>
+const photos = document.getElementById('photos');
+const imagePreview = document.getElementById('image-preview');
+let selectedImages = [];
+
+photos.addEventListener('change', function() {
+  selectedImages.forEach(url => URL.revokeObjectURL(url));
+  selectedImages = [];
+  imagePreview.innerHTML = '';
+
+  Array.from(this.files).forEach(file => {
+    if (!file.type.startsWith('image/')) return;
+
+    const url = URL.createObjectURL(file);
+    selectedImages.push(url);
+
+    const img = document.createElement('img');
+    img.src = url;
+    imagePreview.appendChild(img);
+  });
+});
+
+document.getElementById('listing-form')
+.addEventListener('submit', function(event) {
+  event.preventDefault();
+
+  const title = document.getElementById('title').value.trim();
+  const address = document.getElementById('address').value.trim();
+  const price = document.getElementById('normal-price').value;
+  const area = document.getElementById('area').value;
+  const capacity = document.getElementById('capacity').value;
+
+  if (!title || !address || !price || selectedImages.length === 0) {
+    alert('لطفاً عنوان، آدرس، قیمت و حداقل یک تصویر را وارد کن.');
+    return;
+  }
+
+  document.getElementById('preview-title').textContent = title;
+  document.getElementById('preview-address').textContent = address;
+  document.getElementById('preview-price').textContent =
+    Number(price).toLocaleString('fa-IR') + ' تومان / شب';
+
+  document.getElementById('preview-specs').textContent =
+    (area ? area + ' متر' : '') +
+    (area && capacity ? ' | ' : '') +
+    (capacity ? capacity + ' نفر' : '');
+
+  document.getElementById('preview-image').src = selectedImages[0];
+
+  document.getElementById('preview').style.display = 'block';
+  document.getElementById('preview').scrollIntoView({
+    behavior: 'smooth'
+  });
+});
+
+document.getElementById('reset-button')
+.addEventListener('click', function() {
+  selectedImages.forEach(url => URL.revokeObjectURL(url));
+  selectedImages = [];
+  imagePreview.innerHTML = '';
+  document.getElementById('preview').style.display = 'none';
+});
+</script>
+
+</body>
+</html>
