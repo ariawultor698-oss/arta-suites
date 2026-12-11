@@ -43,5 +43,31 @@
       "images/listings/23e11ddf8419/aee93c37ebb54a18a3ea3e24f0d05b7a.jpg",
       "images/listings/23e11ddf8419/79f0712f11584bd5ba67b63821267da8.jpg"
     ]
+  },
+  {
+    "id": "fee72ed1214f",
+    "title": "سوییت کوتاه مدت",
+    "property_type": "سوئیت",
+    "address": "ارومیه / امام / خیابان 4",
+    "area": "120",
+    "capacity": "4",
+    "normal_price": "3200000",
+    "weekend_price": "3700000",
+    "holiday_price": "3700000",
+    "extra_price": "700000",
+    "features": [
+      "واحد _ لوکس _ تلوزیون _ اجاق گاز _ ۳عدد تختخواب دونفره _ کولرگازی _ مبلمان"
+    ],
+    "description": "واحد دوخوابه لوکس دارای امکانات تلوزیون.اجاق گاز.۳عددتختخواب دونفره.کولرگازی.مبلمان.واقع در خیابان امام",
+    "phone": "09339215726",
+    "whatsapp": "09339215726",
+    "images": [
+      "images/listings/fee72ed1214f/695d0bc372d34232a7706eb1d130c112.webp",
+      "images/listings/fee72ed1214f/dbff3c83c9c546cea58e71c231f23f31.webp",
+      "images/listings/fee72ed1214f/a9bcc4c237984f1f85b3e672203080cd.webp",
+      "images/listings/fee72ed1214f/42685b9b0b23433d9a6aa86fb00c42d6.webp",
+      "images/listings/fee72ed1214f/9c91e7d3faeb4dd0a02e14a14849767c.webp",
+      "images/listings/fee72ed1214f/cbb80053905746ba88197f11cd020b54.webp"
+    ]
   }
 ]
