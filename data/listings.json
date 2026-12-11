@@ -21,5 +21,27 @@
       "images/listings/31ed5069d62b/d3073a5806fe42f2aaa6331f2c8d6bc5.webp",
       "images/listings/31ed5069d62b/8495e01ab5234f05a6c30b3a7525628f.webp"
     ]
+  },
+  {
+    "id": "23e11ddf8419",
+    "title": "سوییت دنج",
+    "property_type": "سوئیت",
+    "address": "ارومیه / استاد شهریار / خیابان پرنیان",
+    "area": "80",
+    "capacity": "2",
+    "normal_price": "3000000",
+    "weekend_price": "4000000",
+    "holiday_price": "4500000",
+    "extra_price": "1000000",
+    "features": [
+      "تمیز و مرتب _ نزدیک به مراکز تفریحی و درمانی"
+    ],
+    "description": "تمیز و مرتب مخصوص خانواده نزدیک به مراکز درمانی و تفریحی\r\nتک خوابه دوخوابه سه خوابه\r\nلوکیشنها _ازادگان_مدنی_عمار_ابیاری_مدرس_سراه ایثار",
+    "phone": "09024290370",
+    "whatsapp": "09024290370",
+    "images": [
+      "images/listings/23e11ddf8419/aee93c37ebb54a18a3ea3e24f0d05b7a.jpg",
+      "images/listings/23e11ddf8419/79f0712f11584bd5ba67b63821267da8.jpg"
+    ]
   }
 ]
