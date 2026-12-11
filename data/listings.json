@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "31ed5069d62b",
+    "title": "سوییت دربست",
+    "property_type": "سوئیت",
+    "address": "ارومیه / عسگرخان",
+    "area": "40",
+    "capacity": "2",
+    "normal_price": "2000000",
+    "weekend_price": "2350000",
+    "holiday_price": "2350000",
+    "extra_price": "",
+    "features": [
+      "دو خوابه _ وسط شهر _ مکان امن"
+    ],
+    "description": "با سلام ، سوییت دوخوابه دربست تمیز و مرتب اماده مسافر و همشهریان گرامی لوکیشن وسط شهر نزدیک همه جا رو خیابان اصلی جای امن و دسترسی اسان ب همه چی\r\nلطفا افراد معتاد و حاشیه دار تماس نگیرن ممنون",
+    "phone": "09339215726",
+    "whatsapp": "09339215726",
+    "images": [
+      "images/listings/31ed5069d62b/dd25c047367e4be88983211c9d4ba90b.webp",
+      "images/listings/31ed5069d62b/d3073a5806fe42f2aaa6331f2c8d6bc5.webp",
+      "images/listings/31ed5069d62b/8495e01ab5234f05a6c30b3a7525628f.webp"
+    ]
+  }
+]
