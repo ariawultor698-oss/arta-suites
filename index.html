@@ -4,80 +4,368 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>ARTA SUITES | اقامتی متفاوت</title>
-<meta name="description" content="معرفی سوئیت‌های منتخب در ارومیه">
+<meta name="description" content="معرفی سوئیت‌های منتخب ARTA SUITES در ارومیه">
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap');
 
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Vazirmatn',sans-serif;background:#faf9f6;color:#242424;line-height:1.9}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-header{height:85px;display:flex;align-items:center;justify-content:space-between;padding:0 8%;background:#fff;border-bottom:1px solid #eee}
-.logo{font-family:Georgia,serif;font-size:25px;letter-spacing:4px;color:#a78345;direction:ltr}
-nav a{margin-right:25px;text-decoration:none;color:#333;font-size:13px}
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  background: #faf9f6;
+  color: #242424;
+  line-height: 1.9;
+}
 
-.hero{min-height:460px;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,.1)),url('hotel.jpg') center/cover;display:flex;align-items:center;padding:8%;color:white}
-.hero h1{font-size:38px;font-weight:400;margin-bottom:15px}
-.hero p{font-size:15px;color:#eee}
-.gold{color:#d5b77b}
+header {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
 
-.section{padding:65px 8%}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{font-weight:500;font-size:25px}
-.heading p{color:#888;font-size:13px;margin-top:8px}
+.logo {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  letter-spacing: 4px;
+  color: #a78345;
+  direction: ltr;
+}
 
-.card{background:#fff;border:1px solid #eee;margin-bottom:35px}
-.gallery{display:grid;grid-template-columns:2fr 1fr;gap:5px;height:390px;overflow:hidden}
-.gallery-main img{width:100%;height:100%;object-fit:cover}
-.gallery-side{display:grid;grid-template-rows:1fr 1fr;gap:5px;min-height:0}
-.gallery-side img{width:100%;height:100%;object-fit:cover;min-height:0}
+nav a {
+  margin-right: 22px;
+  text-decoration: none;
+  color: #333;
+  font-size: 13px;
+}
 
-.card-content{padding:28px}
-.card h3{font-size:23px;font-weight:500}
-.location{color:#888;font-size:13px;margin-top:5px}
-.description{color:#666;font-size:14px;margin:18px 0}
+.hero {
+  min-height: 380px;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,.1)),
+    url('hotel.jpg') center/cover;
+  display: flex;
+  align-items: center;
+  padding: 8%;
+  color: white;
+}
 
-.details{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:25px 0}
-.detail{background:#faf9f6;padding:15px;text-align:center;border:1px solid #eee}
-.detail strong{display:block;color:#a78345;font-size:17px}
-.detail span{font-size:12px;color:#888}
+.hero h1 {
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
 
-.price-box{background:#faf9f6;padding:22px;margin:25px 0;border-right:3px solid #a78345}
-.price-box h4{font-size:17px;margin-bottom:12px}
-.price-row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #e8e5df;font-size:14px}
-.price-row:last-child{border:0}
-.price{color:#a78345;font-weight:700}
+.gold {
+  color: #d5b77b;
+}
 
-.subheading{font-size:17px;margin:24px 0 10px}
-.conditions{padding-right:20px;color:#666;font-size:13px}
-.conditions li{margin:7px 0}
+.hero p {
+  color: #eee;
+  font-size: 14px;
+}
 
-.actions{display:flex;gap:12px;margin-top:25px}
-.btn{flex:1;text-align:center;padding:12px;text-decoration:none;font-size:13px;border:1px solid #a78345;color:#9b783e}
-.btn.whatsapp{background:#a78345;color:white}
+.section {
+  padding: 60px 8%;
+}
 
-.second-card{padding:35px;text-align:center;color:#888}
-.second-card h3{color:#333;margin-bottom:8px}
+.heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
 
-.contact{background:#191919;color:white;text-align:center;padding:55px 8%}
-.contact h2{font-weight:400;margin-bottom:15px}
-.contact p{color:#bbb;font-size:14px;margin:10px}
-.contact a{color:#d5b77b;text-decoration:none}
+.heading h2 {
+  font-size: 25px;
+  font-weight: 500;
+}
 
-footer{background:#111;color:#888;text-align:center;padding:22px;font-size:11px;letter-spacing:2px;direction:ltr}
+.heading p {
+  color: #888;
+  font-size: 13px;
+  margin-top: 5px;
+}
 
-@media(max-width:600px){
-header{padding:0 5%;height:75px}
-.logo{font-size:19px;letter-spacing:2px}
-nav a{margin-right:10px;font-size:11px}
-.hero{min-height:350px}
-.hero h1{font-size:28px}
-.section{padding:40px 5%}
-.gallery{height:260px;grid-template-columns:1.5fr 1fr}
-.details{grid-template-columns:repeat(2,1fr)}
-.card-content{padding:18px}
-.price-row{font-size:12px}
+/* LISTING GRID */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: start;
+}
+
+.card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: box-shadow .2s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,.07);
+}
+
+.card-cover {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-info {
+  padding: 17px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.location {
+  color: #888;
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+.card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.price {
+  color: #a78345;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.details-button {
+  border: 1px solid #a78345;
+  color: #9b783e;
+  background: white;
+  padding: 7px 12px;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.details-button:hover {
+  background: #a78345;
+  color: white;
+}
+
+/* DETAILS */
+
+.details {
+  display: none;
+  border-top: 1px solid #eee;
+  padding: 18px;
+}
+
+.card.open .details {
+  display: block;
+}
+
+.details-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+
+.details-gallery img {
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.details-gallery img:first-child {
+  grid-column: span 2;
+  height: 210px;
+}
+
+.details h4 {
+  font-size: 15px;
+  margin: 18px 0 8px;
+}
+
+.description {
+  color: #666;
+  font-size: 12px;
+}
+
+.specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.spec {
+  background: #faf9f6;
+  padding: 10px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.spec strong {
+  display: block;
+  color: #a78345;
+  font-size: 14px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 11px;
+}
+
+.price-row strong {
+  color: #a78345;
+}
+
+.conditions {
+  padding-right: 18px;
+  color: #666;
+  font-size: 12px;
+}
+
+.conditions li {
+  margin: 6px 0;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.btn {
+  flex: 1;
+  text-align: center;
+  padding: 9px 5px;
+  font-size: 11px;
+  text-decoration: none;
+  border: 1px solid #a78345;
+  color: #9b783e;
+}
+
+.btn.whatsapp {
+  background: #a78345;
+  color: white;
+}
+
+.coming-soon {
+  min-height: 270px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #999;
+  text-align: center;
+  padding: 20px;
+}
+
+.coming-soon h3 {
+  color: #444;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.contact {
+  background: #191919;
+  color: white;
+  text-align: center;
+  padding: 50px 8%;
+}
+
+.contact h2 {
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.contact p {
+  color: #bbb;
+  font-size: 13px;
+  margin: 9px;
+}
+
+.contact a {
+  color: #d5b77b;
+  text-decoration: none;
+}
+
+footer {
+  background: #111;
+  color: #888;
+  text-align: center;
+  padding: 22px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  direction: ltr;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 0 5%;
+    height: 70px;
+  }
+
+  .logo {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+
+  nav a {
+    margin-right: 10px;
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 300px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .section {
+    padding: 40px 5%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card-cover {
+    height: 210px;
+  }
 }
 </style>
 </head>
@@ -85,134 +373,192 @@ nav a{margin-right:10px;font-size:11px}
 <body>
 
 <header>
-<div class="logo">ARTA SUITES</div>
-<nav>
-<a href="#suites">سوئیت‌ها</a>
-<a href="#contact">تماس با ما</a>
-</nav>
+  <div class="logo">ARTA SUITES</div>
+  <nav>
+    <a href="#suites">سوئیت‌ها</a>
+    <a href="#contact">تماس با ما</a>
+  </nav>
 </header>
 
 <section class="hero">
-<div>
-<h1>اقامتی متفاوت،<br><span class="gold">تجربه‌ای ماندگار</span></h1>
-<p>انتخابی شایسته برای اقامت شما</p>
-</div>
+  <div>
+    <h1>
+      اقامتی متفاوت،<br>
+      <span class="gold">تجربه‌ای ماندگار</span>
+    </h1>
+    <p>انتخابی شایسته برای اقامت شما</p>
+  </div>
 </section>
 
 <section class="section" id="suites">
 
-<div class="heading">
-<h2>سوئیت‌های منتخب</h2>
-<p>فضایی برای آرامش و تجربه‌ای متفاوت</p>
-</div>
+  <div class="heading">
+    <h2>سوئیت‌های منتخب</h2>
+    <p>اقامتگاه‌های منتخب ARTA SUITES</p>
+  </div>
 
-<!-- SUITE ONE -->
+  <div class="cards">
 
-<article class="card">
+    <!-- SUITE ONE -->
 
-<div class="gallery">
-<div class="gallery-main">
-<img src="suite-1.jpg" alt="تصویر اصلی سوئیت">
-</div>
-<div class="gallery-side">
-<img src="suite-1-2.jpg" alt="تصویر دوم سوئیت">
-<img src="suite-1-3.jpg" alt="تصویر سوم سوئیت">
-</div>
-</div>
+    <article class="card" id="suite-one">
 
-<div style="padding:12px 25px;color:#999;font-size:12px">
-تصویر چهارم:
-<img src="suite-1-4.jpg" alt="تصویر چهارم سوئیت" style="width:100%;height:190px;object-fit:cover;margin-top:8px">
-</div>
+      <img class="card-cover"
+           src="suite-1.jpg"
+           alt="سوئیت یک‌خوابه ارومیه">
 
-<div class="card-content">
+      <div class="card-info">
 
-<h3>سوئیت یک‌خوابه ۵۰ متری</h3>
-<div class="location">ارومیه، شکارچی، میدان حضرت‌پور</div>
+        <h3>سوئیت یک‌خوابه ۵۰ متری</h3>
 
-<p class="description">
-سوئیتی تمیز، مرتب و مجهز به امکانات موردنیاز برای اقامتی آرام و دلنشین.
-محیطی ساکت و بدون مزاحمت، مناسب اقامت خانوادگی و سفرهای کاری.
-اجاره به‌صورت روزانه، هفتگی و ماهانه.
-</p>
+        <div class="location">
+          ارومیه، شکارچی، میدان حضرت‌پور
+        </div>
 
-<div class="details">
-<div class="detail">
-<strong>۵۰ متر</strong>
-<span>متراژ</span>
-</div>
-<div class="detail">
-<strong>۱</strong>
-<span>اتاق خواب</span>
-</div>
-<div class="detail">
-<strong>۲ نفر</strong>
-<span>ظرفیت استاندارد</span>
-</div>
-<div class="detail">
-<strong>۴ نفر</strong>
-<span>حداکثر ظرفیت</span>
-</div>
-</div>
+        <div class="card-bottom">
 
-<div class="price-box">
-<h4>تعرفه اقامت هر شب</h4>
-<div class="price-row">
-<span>روزهای عادی</span>
-<span class="price">۲,۲۰۰,۰۰۰ تومان</span>
-</div>
-<div class="price-row">
-<span>آخر هفته</span>
-<span class="price">۲,۲۰۰,۰۰۰ تومان</span>
-</div>
-<div class="price-row">
-<span>تعطیلات و مناسبت‌ها</span>
-<span class="price">۲,۲۰۰,۰۰۰ تومان</span>
-</div>
-<div class="price-row">
-<span>هزینه هر نفر اضافه</span>
-<span class="price">۱,۲۰۰,۰۰۰ تومان</span>
-</div>
-</div>
+          <div class="price">
+            ۲,۲۰۰,۰۰۰ تومان
+            <small style="font-weight:400"> / شب</small>
+          </div>
 
-<h4 class="subheading">شرایط پذیرش مهمان</h4>
-<ul class="conditions">
-<li>پذیرش مسافران غیربومی با مدارک شناسایی معتبر</li>
-<li>عدم پذیرش افراد دارای اعتیاد</li>
-<li>مناسب برای اقامت خانوادگی و سفرهای کاری</li>
-<li>تخفیف ویژه برای بیماران، از جمله بیماران سرطانی و دیالیزی</li>
-</ul>
+          <button class="details-button"
+                  type="button"
+                  onclick="toggleDetails('suite-one')">
+            مشاهده جزئیات
+          </button>
 
-<div class="actions">
-<a class="btn" href="tel:09024290370">تماس و رزرو</a>
-<a class="btn whatsapp" href="https://wa.me/989024290370">ارتباط در واتساپ</a>
-</div>
+        </div>
+      </div>
 
-</div>
-</article>
+      <div class="details">
 
-<!-- SUITE TWO -->
+        <div class="details-gallery">
+          <img src="suite-1.jpg" alt="نمای اصلی سوئیت">
+          <img src="suite-1-2.jpg" alt="تصویر دوم سوئیت">
+          <img src="suite-1-3.jpg" alt="تصویر سوم سوئیت">
+          <img src="suite-1-4.jpg" alt="تصویر چهارم سوئیت">
+        </div>
 
-<article class="card second-card">
-<h3>سوئیت شماره دو</h3>
-<p>اطلاعات و تصاویر این سوئیت به‌زودی اضافه می‌شود.</p>
-</article>
+        <h4>مشخصات سوئیت</h4>
 
+        <div class="specs">
+          <div class="spec">
+            <strong>۵۰ متر</strong>
+            متراژ
+          </div>
+          <div class="spec">
+            <strong>یک‌خوابه</strong>
+            تعداد اتاق
+          </div>
+          <div class="spec">
+            <strong>۲ نفر</strong>
+            ظرفیت استاندارد
+          </div>
+          <div class="spec">
+            <strong>۴ نفر</strong>
+            حداکثر ظرفیت
+          </div>
+        </div>
+
+        <h4>تعرفه اقامت هر شب</h4>
+
+        <div class="price-row">
+          <span>روزهای عادی</span>
+          <strong>۲,۲۰۰,۰۰۰ تومان</strong>
+        </div>
+
+        <div class="price-row">
+          <span>آخر هفته</span>
+          <strong>۲,۲۰۰,۰۰۰ تومان</strong>
+        </div>
+
+        <div class="price-row">
+          <span>تعطیلات و مناسبت‌ها</span>
+          <strong>۲,۲۰۰,۰۰۰ تومان</strong>
+        </div>
+
+        <div class="price-row">
+          <span>هر نفر اضافه</span>
+          <strong>۱,۲۰۰,۰۰۰ تومان</strong>
+        </div>
+
+        <h4>توضیحات</h4>
+
+        <p class="description">
+          سوئیتی تمیز، مرتب و مجهز به امکانات موردنیاز برای اقامتی آرام و دلنشین.
+          محیطی ساکت و بدون مزاحمت، مناسب اقامت خانوادگی و سفرهای کاری.
+          اجاره به‌صورت روزانه، هفتگی و ماهانه.
+        </p>
+
+        <h4>شرایط پذیرش مهمان</h4>
+
+        <ul class="conditions">
+          <li>پذیرش مسافران غیربومی با مدارک شناسایی معتبر</li>
+          <li>عدم پذیرش افراد دارای اعتیاد</li>
+          <li>مناسب برای اقامت خانوادگی و سفرهای کاری</li>
+          <li>تخفیف ویژه برای بیماران سرطانی، دیالیزی و سایر بیماران</li>
+        </ul>
+
+        <div class="actions">
+          <a class="btn" href="tel:09024290370">تماس و رزرو</a>
+          <a class="btn whatsapp" href="https://wa.me/989024290370">
+            واتساپ
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- SUITE TWO -->
+
+    <article class="card">
+
+      <div class="coming-soon">
+        <h3>سوئیت شماره دو</h3>
+        <p>اطلاعات این اقامتگاه به‌زودی منتشر می‌شود.</p>
+      </div>
+
+    </article>
+
+  </div>
 </section>
 
 <section class="contact" id="contact">
-<h2>ارتباط با ARTA SUITES</h2>
-<p>برای اطلاع از قیمت و رزرو تلفنی با ما در ارتباط باشید.</p>
-<p><a href="tel:09024290370">09024290370</a></p>
-<p><a href="tel:09339215726">09339215726</a></p>
-<p>
-<a href="https://wa.me/989024290370">واتساپ اول</a>
-|
-<a href="https://wa.me/989339215726">واتساپ دوم</a>
-</p>
+
+  <h2>ارتباط با ARTA SUITES</h2>
+
+  <p>برای اطلاع از قیمت و رزرو تلفنی با ما در ارتباط باشید.</p>
+
+  <p><a href="tel:09024290370">09024290370</a></p>
+  <p><a href="tel:09339215726">09339215726</a></p>
+
+  <p>
+    <a href="https://wa.me/989024290370">واتساپ اول</a>
+    |
+    <a href="https://wa.me/989339215726">واتساپ دوم</a>
+  </p>
+
 </section>
 
-<footer>ARTA SUITES — STAY DIFFERENT</footer>
+<footer>
+  ARTA SUITES — STAY DIFFERENT
+</footer>
+
+<script>
+function toggleDetails(id) {
+  const card = document.getElementById(id);
+  const button = card.querySelector('.details-button');
+
+  card.classList.toggle('open');
+
+  if (card.classList.contains('open')) {
+    button.textContent = 'بستن جزئیات';
+  } else {
+    button.textContent = 'مشاهده جزئیات';
+  }
+}
+</script>
 
 </body>
 </html>
