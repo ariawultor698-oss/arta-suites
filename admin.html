@@ -476,7 +476,10 @@ footer {
   ARTA SUITES — ADMIN PANEL
 </footer>
 
+
 <script>
+const API_URL = 'https://arta-sdmin-api.onrender.com';
+
 const photos = document.getElementById('photos');
 const imagePreview = document.getElementById('image-preview');
 let selectedImages = [];
@@ -499,24 +502,26 @@ photos.addEventListener('change', function() {
 });
 
 document.getElementById('listing-form')
-.addEventListener('submit', function(event) {
+.addEventListener('submit', async function(event) {
   event.preventDefault();
 
   const title = document.getElementById('title').value.trim();
   const address = document.getElementById('address').value.trim();
   const price = document.getElementById('normal-price').value;
-  const area = document.getElementById('area').value;
-  const capacity = document.getElementById('capacity').value;
 
-  if (!title || !address || !price || selectedImages.length === 0) {
+  if (!title || !address || !price || photos.files.length === 0) {
     alert('لطفاً عنوان، آدرس، قیمت و حداقل یک تصویر را وارد کن.');
     return;
   }
 
+  // نمایش پیش‌نمایش
   document.getElementById('preview-title').textContent = title;
   document.getElementById('preview-address').textContent = address;
   document.getElementById('preview-price').textContent =
     Number(price).toLocaleString('fa-IR') + ' تومان / شب';
+
+  const area = document.getElementById('area').value;
+  const capacity = document.getElementById('capacity').value;
 
   document.getElementById('preview-specs').textContent =
     (area ? area + ' متر' : '') +
@@ -524,11 +529,93 @@ document.getElementById('listing-form')
     (capacity ? capacity + ' نفر' : '');
 
   document.getElementById('preview-image').src = selectedImages[0];
-
   document.getElementById('preview').style.display = 'block';
-  document.getElementById('preview').scrollIntoView({
-    behavior: 'smooth'
+
+  // دریافت کلید مدیریت
+  let adminKey = sessionStorage.getItem('arta_admin_key');
+
+  if (!adminKey) {
+    adminKey = prompt('کلید محرمانه مدیریت ARTA را وارد کن:');
+
+    if (!adminKey) {
+      alert('انتشار لغو شد.');
+      return;
+    }
+
+    sessionStorage.setItem('arta_admin_key', adminKey);
+  }
+
+  // آماده‌سازی اطلاعات آگهی
+  const formData = new FormData();
+
+  const fields = {
+    title: 'title',
+    property_type: 'type',
+    address: 'address',
+    area: 'area',
+    capacity: 'capacity',
+    normal_price: 'normal-price',
+    weekend_price: 'weekend-price',
+    holiday_price: 'holiday-price',
+    extra_price: 'extra-price',
+    features: 'features',
+    description: 'description',
+    phone: 'phone',
+    whatsapp: 'whatsapp'
+  };
+
+  for (const [serverName, elementId] of Object.entries(fields)) {
+    const element = document.getElementById(elementId);
+    if (element) {
+      formData.append(serverName, element.value);
+    }
+  }
+
+  Array.from(photos.files).forEach(file => {
+    formData.append('photos', file);
   });
+
+  const submitButton = this.querySelector('[type="submit"]');
+  const oldButtonText = submitButton.textContent;
+
+  submitButton.disabled = true;
+  submitButton.textContent = 'در حال انتشار...';
+
+  try {
+    const response = await fetch(API_URL + '/api/listings', {
+      method: 'POST',
+      headers: {
+        'X-Admin-Key': adminKey
+      },
+      body: formData
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      if (response.status === 401) {
+        sessionStorage.removeItem('arta_admin_key');
+      }
+
+      throw new Error(result.detail || 'خطا در انتشار آگهی');
+    }
+
+    alert('آگهی با موفقیت منتشر شد!');
+
+    this.reset();
+
+    selectedImages.forEach(url => URL.revokeObjectURL(url));
+    selectedImages = [];
+    imagePreview.innerHTML = '';
+
+    document.getElementById('preview').style.display = 'none';
+
+  } catch (error) {
+    alert('انتشار انجام نشد:\n' + error.message);
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = oldButtonText;
+  }
 });
 
 document.getElementById('reset-button')
@@ -539,6 +626,7 @@ document.getElementById('reset-button')
   document.getElementById('preview').style.display = 'none';
 });
 </script>
+
 
 </body>
 </html>
