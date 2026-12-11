@@ -207,6 +207,7 @@ nav a {
 .description {
   color: #666;
   font-size: 12px;
+  white-space: pre-line;
 }
 
 .specs {
@@ -408,7 +409,6 @@ footer {
            alt="سوئیت یک‌خوابه ارومیه">
 
       <div class="card-info">
-
         <h3>سوئیت یک‌خوابه ۵۰ متری</h3>
 
         <div class="location">
@@ -416,7 +416,6 @@ footer {
         </div>
 
         <div class="card-bottom">
-
           <div class="price">
             ۲,۲۰۰,۰۰۰ تومان
             <small style="font-weight:400"> / شب</small>
@@ -427,7 +426,6 @@ footer {
                   onclick="toggleDetails('suite-one')">
             مشاهده جزئیات
           </button>
-
         </div>
       </div>
 
@@ -467,17 +465,14 @@ footer {
           <span>روزهای عادی</span>
           <strong>۲,۲۰۰,۰۰۰ تومان</strong>
         </div>
-
         <div class="price-row">
           <span>آخر هفته</span>
           <strong>۲,۲۰۰,۰۰۰ تومان</strong>
         </div>
-
         <div class="price-row">
           <span>تعطیلات و مناسبت‌ها</span>
           <strong>۲,۲۰۰,۰۰۰ تومان</strong>
         </div>
-
         <div class="price-row">
           <span>هر نفر اضافه</span>
           <strong>۱,۲۰۰,۰۰۰ تومان</strong>
@@ -506,7 +501,6 @@ footer {
             واتساپ
           </a>
         </div>
-
       </div>
     </article>
 
@@ -519,7 +513,6 @@ footer {
            alt="هتل ۵۰ متری ارومیه">
 
       <div class="card-info">
-
         <h3>هتل ۵۰ متری</h3>
 
         <div class="location">
@@ -527,7 +520,6 @@ footer {
         </div>
 
         <div class="card-bottom">
-
           <div class="price">
             ۱,۱۵۰,۰۰۰ تومان
             <small style="font-weight:400"> / شب</small>
@@ -538,7 +530,6 @@ footer {
                   onclick="toggleDetails('hotel-two')">
             مشاهده جزئیات
           </button>
-
         </div>
       </div>
 
@@ -559,17 +550,14 @@ footer {
             <strong>۵۰ متر</strong>
             متراژ
           </div>
-
           <div class="spec">
             <strong>۱۵ نفر</strong>
             ظرفیت
           </div>
-
           <div class="spec">
             <strong>مستر</strong>
             نوع اتاق
           </div>
-
           <div class="spec">
             <strong>دارد</strong>
             پارکینگ
@@ -582,17 +570,14 @@ footer {
           <span>روزهای عادی</span>
           <strong>۱,۱۵۰,۰۰۰ تومان</strong>
         </div>
-
         <div class="price-row">
           <span>آخر هفته</span>
           <strong>۱,۶۵۰,۰۰۰ تومان</strong>
         </div>
-
         <div class="price-row">
           <span>تعطیلات و مناسبت‌ها</span>
           <strong>۲,۱۵۰,۰۰۰ تومان</strong>
         </div>
-
         <div class="price-row">
           <span>هر نفر اضافه</span>
           <strong>۱,۱۵۰,۰۰۰ تومان</strong>
@@ -607,18 +592,16 @@ footer {
 
         <div class="actions">
           <a class="btn" href="tel:09339215726">تماس و رزرو</a>
-
           <a class="btn whatsapp"
              href="https://wa.me/989339215726"
              target="_blank">
             واتساپ
           </a>
         </div>
-
       </div>
     </article>
 
-    <!-- NEW LISTINGS FROM ARTA ADMIN WILL APPEAR HERE -->
+    <!-- NEW LISTINGS FROM ARTA ADMIN -->
 
   </div>
 </section>
@@ -626,7 +609,6 @@ footer {
 <section class="contact" id="contact">
 
   <h2>ارتباط با ARTA SUITES</h2>
-
   <p>برای اطلاع از قیمت و رزرو تلفنی با ما در ارتباط باشید.</p>
 
   <p><a href="tel:09024290370">09024290370</a></p>
@@ -659,9 +641,9 @@ function toggleDetails(id) {
   }
 }
 
-/* ARTA ADMIN CONNECTION */
+/* ARTA LISTINGS FROM GITHUB PAGES */
 
-const ARTA_API = 'https://arta-sdmin-api.onrender.com';
+const LISTINGS_URL = 'data/listings.json';
 const IMAGE_BASE = 'https://ariawultor698-oss.github.io/arta-suites/';
 
 function escapeHTML(value) {
@@ -868,7 +850,8 @@ function createListingCard(item) {
 async function loadArtaListings() {
   try {
     const response = await fetch(
-      ARTA_API + '/api/listings'
+      LISTINGS_URL + '?v=' + Date.now(),
+      { cache: 'no-store' }
     );
 
     if (!response.ok) {
@@ -879,7 +862,7 @@ async function loadArtaListings() {
 
     const container = document.querySelector('.cards');
 
-    if (!Array.isArray(listings)) return;
+    if (!Array.isArray(listings) || !container) return;
 
     listings.forEach(item => {
       if (!item || !item.id) return;
