@@ -69,5 +69,26 @@
       "images/listings/fee72ed1214f/9c91e7d3faeb4dd0a02e14a14849767c.webp",
       "images/listings/fee72ed1214f/cbb80053905746ba88197f11cd020b54.webp"
     ]
+  },
+  {
+    "id": "2ce1d326dc63",
+    "title": "سوییت مجهز",
+    "property_type": "سوئیت",
+    "address": "ارومیه / پل قویون / بدیعی",
+    "area": "120",
+    "capacity": "4",
+    "normal_price": "4000000",
+    "weekend_price": "4000000",
+    "holiday_price": "4000000",
+    "extra_price": "",
+    "features": [
+      "لباس شویی _ یخچال _ تلویزیون _ ماهواره _ بخاری _ نما رومی"
+    ],
+    "description": "سوییت لوکس و مجهز در مکانی آرام و پر امنیت",
+    "phone": "09339215726",
+    "whatsapp": "09339215726",
+    "images": [
+      "images/listings/2ce1d326dc63/c880501e0bdb4f79a09d4d69f3f931e3.png"
+    ]
   }
 ]
