@@ -111,5 +111,29 @@
     "images": [
       "images/listings/0d4369434b20/6c3c4b3ad688443c96b8012b8424d9b3.jpg"
     ]
+  },
+  {
+    "id": "ad1ba1217bb6",
+    "title": "اجاره سوییت ",
+    "property_type": "سوئیت",
+    "address": "ارومیه / خیام جنوبی",
+    "area": "55",
+    "capacity": "4",
+    "normal_price": "2500000",
+    "weekend_price": "2500000",
+    "holiday_price": "2500000",
+    "extra_price": "",
+    "features": [
+      "مبلمان _ هود _ میز نهار خوری _ شوفاژ"
+    ],
+    "description": "با عرض درود و احترام \r\nیک عدد سوییت لوکس و دنج در منطقه ای آرام و زیبا",
+    "phone": "09024290370",
+    "whatsapp": "09024290370",
+    "images": [
+      "images/listings/ad1ba1217bb6/329ae9426658439eb019e2186d7489f5.jpg",
+      "images/listings/ad1ba1217bb6/d7b87002587b4b2a98a78bdf6cf0dcc7.jpg",
+      "images/listings/ad1ba1217bb6/5f67b5af6e554b07ac9640c25805a3b8.jpg",
+      "images/listings/ad1ba1217bb6/60e48721210e4c878691eeade21701c7.jpg"
+    ]
   }
 ]
