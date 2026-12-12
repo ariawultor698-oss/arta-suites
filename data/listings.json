@@ -135,5 +135,29 @@
       "images/listings/ad1ba1217bb6/5f67b5af6e554b07ac9640c25805a3b8.jpg",
       "images/listings/ad1ba1217bb6/60e48721210e4c878691eeade21701c7.jpg"
     ]
+  },
+  {
+    "id": "dffc667129ad",
+    "title": "سوییت لوکس و مجهز",
+    "property_type": "سوئیت",
+    "address": " ارومیه / خیام جنوبی",
+    "area": "57",
+    "capacity": "4",
+    "normal_price": "2500000",
+    "weekend_price": "2500000",
+    "holiday_price": "2500000",
+    "extra_price": "",
+    "features": [
+      "وان _ تلویزیون _ مبلمان _ میز نهار خوری"
+    ],
+    "description": "با درود فراوان خدمت شما دوستان محترم \r\nیک واحد سوییت براتون موجود کردیم دو خوابه طبقه همکف بسیار امن و لوکس \r\nلذت ببرید",
+    "phone": "09024290370",
+    "whatsapp": "09024290370",
+    "images": [
+      "images/listings/dffc667129ad/8e47d2ae0dc641968bf7ac17d4f438fb.jpg",
+      "images/listings/dffc667129ad/4149cb63a3f44ea08ef452521709fb0d.jpg",
+      "images/listings/dffc667129ad/6318fbd2515f43fea81dd7ec72b4d58c.jpg",
+      "images/listings/dffc667129ad/7cf08aef7bc94e49a34666aff8289df0.jpg"
+    ]
   }
 ]
