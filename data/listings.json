@@ -207,5 +207,30 @@
       "images/listings/7c166e70c42a/c2e08345a54849cfb3c78e9a329c44d4.jpg",
       "images/listings/7c166e70c42a/2240f7158e584dbd99bf507d40f6e2ac.jpg"
     ]
+  },
+  {
+    "id": "c6dd438edb15",
+    "title": "سوییت کاشانی",
+    "property_type": "سوئیت",
+    "address": "ارومیه / کاشانی",
+    "area": "55",
+    "capacity": "4",
+    "normal_price": "2500000",
+    "weekend_price": "2500000",
+    "holiday_price": "2500000",
+    "extra_price": "",
+    "features": [
+      "نزدیک به مراکز درمانی _  دارای آسانسور _ گرمایش از کف _ میز ناهار خوری _ مبلمان"
+    ],
+    "description": "با عرض درود و احترام \r\nیه سوییت براتون موجود کردیم که واقعا رو دست نداره مخصوصا برای دوستانی که از شهرستان تشریف میارن برای کار های پزشکی \r\nواحد بسیار دنج و لوکسه دو خواب خوش ساخت در محله ای دنج و آرام \r\n\r\nبرای دریافت اطلاعات دقیق تر با کارشناسان ما در آرتا سوییتس در ارتباط باشید",
+    "phone": "09024290370",
+    "whatsapp": "09024290370",
+    "images": [
+      "images/listings/c6dd438edb15/7bdaa55e63e342f6afd2c62a76b86fac.jpg",
+      "images/listings/c6dd438edb15/c5e0814db23d4d32bea3e19bed556cde.jpg",
+      "images/listings/c6dd438edb15/e971f13f5a414e3f8cf0d5525c33536f.jpg",
+      "images/listings/c6dd438edb15/badd5a7e0c7e41cf80908ba7285944de.jpg",
+      "images/listings/c6dd438edb15/e7d68cb5d7ba42e198365ebfb5f7f301.jpg"
+    ]
   }
 ]
