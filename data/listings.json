@@ -184,5 +184,28 @@
       "images/listings/799964a014cd/a21463bf4af048eda8f21b4996465336.jpg",
       "images/listings/799964a014cd/097f0ff3ea18403c91a99b240216195a.jpg"
     ]
+  },
+  {
+    "id": "7c166e70c42a",
+    "title": "سوییت بر خیابان",
+    "property_type": "سوئیت",
+    "address": "ارومیه / خیام جنوبی",
+    "area": "45",
+    "capacity": "4",
+    "normal_price": "2500000",
+    "weekend_price": "2500000",
+    "holiday_price": "2500000",
+    "extra_price": "",
+    "features": [
+      "بخاری _ تلویزیون _ مبلمان"
+    ],
+    "description": "درود بر شما\r\nیک واحد سوییت 45 متری خوش ساخت دو خوابه مناسب برای استراحت و تجربه ای از آرامش",
+    "phone": "09024290370",
+    "whatsapp": "09024290370",
+    "images": [
+      "images/listings/7c166e70c42a/336293b362b44a2f94cd1ce43ff3aa24.jpg",
+      "images/listings/7c166e70c42a/c2e08345a54849cfb3c78e9a329c44d4.jpg",
+      "images/listings/7c166e70c42a/2240f7158e584dbd99bf507d40f6e2ac.jpg"
+    ]
   }
 ]
