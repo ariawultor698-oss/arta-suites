@@ -159,5 +159,30 @@
       "images/listings/dffc667129ad/6318fbd2515f43fea81dd7ec72b4d58c.jpg",
       "images/listings/dffc667129ad/7cf08aef7bc94e49a34666aff8289df0.jpg"
     ]
+  },
+  {
+    "id": "799964a014cd",
+    "title": "سوییت ویلایی",
+    "property_type": "سوئیت",
+    "address": "ارومیه / چهار کیلومتری جاده چیچست",
+    "area": "75",
+    "capacity": "4",
+    "normal_price": "2500000",
+    "weekend_price": "2500000",
+    "holiday_price": "2500000",
+    "extra_price": "",
+    "features": [
+      "پارکینگ _ بخاری _ تلویزیون _ مبلمان _ میز  نهار خوری"
+    ],
+    "description": "با عرض درود و احترام \r\nیک واحد سوییت ویلایی دنج مناسب آرامش بیرون شهر ",
+    "phone": "09024290370",
+    "whatsapp": "09024290370",
+    "images": [
+      "images/listings/799964a014cd/1d7b50d997fb4ce6892192bc35aa2088.jpg",
+      "images/listings/799964a014cd/cfc1b55cccaf41d59a184304cd9c1de0.jpg",
+      "images/listings/799964a014cd/b2b44cf83da64ff2b28adb16ed6841cb.jpg",
+      "images/listings/799964a014cd/a21463bf4af048eda8f21b4996465336.jpg",
+      "images/listings/799964a014cd/097f0ff3ea18403c91a99b240216195a.jpg"
+    ]
   }
 ]
